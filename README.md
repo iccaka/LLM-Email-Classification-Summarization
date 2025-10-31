@@ -18,13 +18,9 @@ The development of this solution was aided by AI tools, particularly in the foll
 To set up and run the **Email Classification and Summarization Tool**, follow these steps:
 
 
-1. **Unpack the .zip archive**:
+1. **Clone the project**:
     ```bash
-    # install 'unzip' if you don't have it already installed:
-    $> sudo apt install unzip
-    
-    # unzip the 'indeavr-task.zip' archive in the desired directory:
-    $> unzip indeavr-task.zip
+    $> git clone https://github.com/iccaka/LLM-Email-Classification-Summarization.git
     ```
    
 2. **Install needed requirements**:
