@@ -1,0 +1,17 @@
+Subject: Project Phoenix Weekly Update
+
+Hi Team,
+
+Hope everyone had a good weekend. Just a quick update on Project Phoenix.
+
+We wrapped up Phase 2 last Thursday â€” great work on getting that out on time. The client seemed happy during the Friday sync, though they requested a few changes to the reporting dashboard (mostly color and layout adjustments).
+
+This week, weâ€™ll kick off Phase 3. The priorities are:
+- Setting up the data pipeline for the new analytics module.
+- Finalizing the API contract with the backend team.
+- QA for the mobile components â€” please coordinate with Nisha.
+
+As always, let me know if anythingâ€™s unclear or blocking you.
+
+Best,
+Amina

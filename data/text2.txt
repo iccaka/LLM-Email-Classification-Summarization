@@ -1,0 +1,12 @@
+Subject: Re: Urgent Request â€“ Dashboard Access for Client
+
+Hi,
+
+The client (WaveCorp) reached out this morning â€” theyâ€™re unable to access the dashboard we deployed last week. Apparently, the login credentials we sent arenâ€™t working on their end.
+
+Can someone from the dev team double-check the account setup and ensure theyâ€™ve been granted the right permissions? I think we may have missed assigning the â€œclient_viewâ€ role in the IAM settings.
+
+Theyâ€™re hoping to demo this internally by EOD today, so itâ€™s kind of urgent.
+
+Thanks,
+Jonas

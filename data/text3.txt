@@ -1,0 +1,20 @@
+Subject: Thoughts on Switching to LangChain?
+
+Hey folks,
+
+Just wanted to open up a quick discussion around whether we should switch our current LLM integration from raw OpenAI API calls to using LangChain.
+
+Pros:
+- Better modularity
+- Easier prompt chaining
+- Built-in memory options
+
+Cons:
+- Adds another dependency
+- Slight learning curve
+- Limited support for some of our custom use cases
+
+If anyone has prior experience with it (good or bad), Iâ€™d love to hear your take. Maybe we can set aside 10 mins in Thursdayâ€™s standup?
+
+Cheers,
+Dani
